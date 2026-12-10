@@ -13,7 +13,7 @@
 		"test": "npm run test --workspaces"
 	},
 	"dependencies": {
-		"stylelint": "18.0.0"
+		"stylelint": "18.1.0"
 	},
 	"devDependencies": {
 		"@types/node": "26.4.0",
