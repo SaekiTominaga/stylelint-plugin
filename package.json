@@ -20,7 +20,7 @@
 		"@w0s/oxlint-config": "1.0.9",
 		"@w0s/tsconfig": "3.2.2",
 		"concurrently": "10.1.0",
-		"oxfmt": "0.81.0",
+		"oxfmt": "0.84.0",
 		"publint": "0.3.25",
 		"rimraf": "6.1.6",
 		"stylelint-test-rule-node": "2.0.0",
